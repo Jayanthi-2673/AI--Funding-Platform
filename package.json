@@ -1,0 +1,16 @@
+{
+  "name": "ai-based-funding-platform",
+  "version": "1.0.0",
+  "description": "AI-Based Funding platform with evaluation, SWOT, proposal improvements, and match making.",
+  "scripts": {
+    "setup": "npm i && cd client && npm i && cd ../server && npm i",
+    "client": "npm run dev --prefix client",
+    "server": "npm run start --prefix server",
+    "dev": "concurrently \"npm run client\" \"npm run server\"",
+    "seed": "node server/database/seed.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
